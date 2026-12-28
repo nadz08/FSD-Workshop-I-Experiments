@@ -22,7 +22,7 @@ ABES Engineering College, Ghaziabad — **Full Stack Development Workshop-I** (`
 | 7 | MongoDB Database and Collection Setup | [`Experiment-07-MongoDB-Setup`](./Experiment-07-MongoDB-Setup) | Completed | [Experiment-07.png](./output/Experiment-07.png) |
 | 8 | MongoDB CRUD Operations Using `mongosh` | [`Experiment-08-Mongosh-CRUD`](./Experiment-08-Mongosh-CRUD) | Completed | [Experiment-08.png](./output/Experiment-08.png) |
 | 9 | Developing a REST API Using Express and MongoDB | [`Experiment-09-REST-API`](./Experiment-09-REST-API) | Completed | [Experiment-09.png](./output/Experiment-09.png) |
-| 10 | Version Control and GitHub Submission | `Experiment-10-Git-GitHub` | Pending | — |
+| 10 | Version Control and GitHub Submission | [`Experiment-10-Git-GitHub`](./Experiment-10-Git-GitHub) | Completed | [Experiment-10.png](./output/Experiment-10.png) |
 | 11 | Dockerizing a Node.js and MongoDB Application (Value Added) | `Experiment-11-Docker` | Pending | — |
 | 12 | Student Management System Using MERN, Docker and Render (Value Added) | `Experiment-12-MERN-Student-System` | Pending | — |
 
