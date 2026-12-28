@@ -13,7 +13,6 @@ customEmitter.on('exit', (code) => {
   console.log(`Exit event received with code ${code}.`);
 });
 
-// Emit custom events
 customEmitter.emit('greet', 'Student');
 customEmitter.emit('exit', 0);
 
