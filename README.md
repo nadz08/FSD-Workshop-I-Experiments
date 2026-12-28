@@ -4,8 +4,8 @@ ABES Engineering College, Ghaziabad — **Full Stack Development Workshop-I** (`
 
 ## Student Details
 
-- **Name:** *(Update with your full name)*
-- **Roll No.:** *(Update with your roll number)*
+- **Name:** *Nandika Bhatnagar*
+- **Roll No.:** *2500320230048*
 - **Branch / Year:** B.Tech 2nd Year – ELCE
 - **GitHub:** [nadz08](https://github.com/nadz08)
 
