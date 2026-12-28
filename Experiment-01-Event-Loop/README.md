@@ -1,6 +1,6 @@
 # Experiment 1: Node.js Event-Driven Programming and Event Loop
 
-- **Course Outcome:** CO1
+- **Course Outcome:**CO1
 - **Knowledge Level:** K2
 - **Curriculum Exp. No.:** 1
 
