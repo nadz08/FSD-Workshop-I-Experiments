@@ -1,0 +1,13 @@
+{
+  "name": "experiment-05-crud-routes",
+  "version": "1.0.0",
+  "description": "Experiment 5: Implementing GET, POST, PUT and DELETE Routes in Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
