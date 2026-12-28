@@ -19,7 +19,7 @@ ABES Engineering College, Ghaziabad — **Full Stack Development Workshop-I** (`
 | 4 | Building a Basic GraphQL API | [`Experiment-04-GraphQL-API`](./Experiment-04-GraphQL-API) | Completed | [Experiment-04.png](./output/Experiment-04.png) |
 | 5 | Implementing GET, POST, PUT and DELETE Routes in Node.js | [`Experiment-05-CRUD-Routes`](./Experiment-05-CRUD-Routes) | Completed | [Experiment-05.png](./output/Experiment-05.png) |
 | 6 | Express Server Serving Separate HTML Pages | [`Experiment-06-Express-HTML-Pages`](./Experiment-06-Express-HTML-Pages) | Completed | [Experiment-06.png](./output/Experiment-06.png) |
-| 7 | MongoDB Database and Collection Setup | `Experiment-07-MongoDB-Setup` | Pending | — |
+| 7 | MongoDB Database and Collection Setup | [`Experiment-07-MongoDB-Setup`](./Experiment-07-MongoDB-Setup) | Completed | [Experiment-07.png](./output/Experiment-07.png) |
 | 8 | MongoDB CRUD Operations Using `mongosh` | `Experiment-08-Mongosh-CRUD` | Pending | — |
 | 9 | Developing a REST API Using Express and MongoDB | `Experiment-09-REST-API` | Pending | — |
 | 10 | Version Control and GitHub Submission | `Experiment-10-Git-GitHub` | Pending | — |
