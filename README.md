@@ -1,0 +1,41 @@
+# FSD Workshop-I Experiments
+
+ABES Engineering College, Ghaziabad — **Full Stack Development Workshop-I** (`25VA351`, Session 2026-27)
+
+## Student Details
+
+- **Name:** *(Update with your full name)*
+- **Roll No.:** *(Update with your roll number)*
+- **Branch / Year:** B.Tech 2nd Year – ELCE
+- **GitHub:** [nadz08](https://github.com/nadz08)
+
+## Experiments Index
+
+| No. | Experiment | Folder | Status | Output |
+| --- | ---------- | ------ | ------ | ------ |
+| 1 | Node.js Event-Driven Programming and Event Loop | [`Experiment-01-Event-Loop`](./Experiment-01-Event-Loop) | Completed | [Experiment-01.png](./output/Experiment-01.png) |
+| 2 | File Handling Using the Node.js `fs` Module | `Experiment-02-File-Handling` | Pending | — |
+| 3 | Creating a Basic HTTP Server Using Node.js | `Experiment-03-HTTP-Server` | Pending | — |
+| 4 | Building a Basic GraphQL API | `Experiment-04-GraphQL-API` | Pending | — |
+| 5 | Implementing GET, POST, PUT and DELETE Routes in Node.js | `Experiment-05-CRUD-Routes` | Pending | — |
+| 6 | Express Server Serving Separate HTML Pages | `Experiment-06-Express-HTML-Pages` | Pending | — |
+| 7 | MongoDB Database and Collection Setup | `Experiment-07-MongoDB-Setup` | Pending | — |
+| 8 | MongoDB CRUD Operations Using `mongosh` | `Experiment-08-Mongosh-CRUD` | Pending | — |
+| 9 | Developing a REST API Using Express and MongoDB | `Experiment-09-REST-API` | Pending | — |
+| 10 | Version Control and GitHub Submission | `Experiment-10-Git-GitHub` | Pending | — |
+| 11 | Dockerizing a Node.js and MongoDB Application (Value Added) | `Experiment-11-Docker` | Pending | — |
+| 12 | Student Management System Using MERN, Docker and Render (Value Added) | `Experiment-12-MERN-Student-System` | Pending | — |
+
+## Repository Structure
+
+```text
+FSD-Workshop-I-Experiments/
+|-- README.md
+|-- .gitignore
+|-- Experiment-01-Event-Loop/
+|   |-- README.md
+|   |-- package.json
+|   `-- event-demo.js
+`-- output/
+    `-- Experiment-01.png
+```
