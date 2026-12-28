@@ -14,7 +14,7 @@ ABES Engineering College, Ghaziabad — **Full Stack Development Workshop-I** (`
 | No. | Experiment | Folder | Status | Output |
 | --- | ---------- | ------ | ------ | ------ |
 | 1 | Node.js Event-Driven Programming and Event Loop | [`Experiment-01-Event-Loop`](./Experiment-01-Event-Loop) | Completed | [Experiment-01.png](./output/Experiment-01.png) |
-| 2 | File Handling Using the Node.js `fs` Module | `Experiment-02-File-Handling` | Pending | — |
+| 2 | File Handling Using the Node.js `fs` Module | [`Experiment-02-File-Handling`](./Experiment-02-File-Handling) | Completed | [Experiment-02.png](./output/Experiment-02.png) |
 | 3 | Creating a Basic HTTP Server Using Node.js | `Experiment-03-HTTP-Server` | Pending | — |
 | 4 | Building a Basic GraphQL API | `Experiment-04-GraphQL-API` | Pending | — |
 | 5 | Implementing GET, POST, PUT and DELETE Routes in Node.js | `Experiment-05-CRUD-Routes` | Pending | — |

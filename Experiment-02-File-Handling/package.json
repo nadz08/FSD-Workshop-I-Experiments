@@ -1,0 +1,13 @@
+{
+  "name": "experiment-02-file-handling",
+  "version": "1.0.0",
+  "description": "Experiment 2: File CRUD Operations Using the Node.js fs Module",
+  "main": "file-crud.js",
+  "scripts": {
+    "start": "node file-crud.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
