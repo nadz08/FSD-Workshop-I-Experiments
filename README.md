@@ -16,7 +16,7 @@ ABES Engineering College, Ghaziabad — **Full Stack Development Workshop-I** (`
 | 1 | Node.js Event-Driven Programming and Event Loop | [`Experiment-01-Event-Loop`](./Experiment-01-Event-Loop) | Completed | [Experiment-01.png](./output/Experiment-01.png) |
 | 2 | File Handling Using the Node.js `fs` Module | [`Experiment-02-File-Handling`](./Experiment-02-File-Handling) | Completed | [Experiment-02.png](./output/Experiment-02.png) |
 | 3 | Creating a Basic HTTP Server Using Node.js | [`Experiment-03-HTTP-Server`](./Experiment-03-HTTP-Server) | Completed | [Experiment-03.png](./output/Experiment-03.png) |
-| 4 | Building a Basic GraphQL API | `Experiment-04-GraphQL-API` | Pending | — |
+| 4 | Building a Basic GraphQL API | [`Experiment-04-GraphQL-API`](./Experiment-04-GraphQL-API) | Completed | [Experiment-04.png](./output/Experiment-04.png) |
 | 5 | Implementing GET, POST, PUT and DELETE Routes in Node.js | `Experiment-05-CRUD-Routes` | Pending | — |
 | 6 | Express Server Serving Separate HTML Pages | `Experiment-06-Express-HTML-Pages` | Pending | — |
 | 7 | MongoDB Database and Collection Setup | `Experiment-07-MongoDB-Setup` | Pending | — |
