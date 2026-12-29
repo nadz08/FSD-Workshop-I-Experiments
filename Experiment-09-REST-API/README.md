@@ -43,10 +43,6 @@ Create a REST API using Express.js and MongoDB (via Mongoose) supporting `POST /
    - `PUT /students/:id` — `{ "age": 21 }`
    - `DELETE /students/:id`
 
-## Output Screenshot
-
-[`../output/Experiment-09.png`](../output/Experiment-09.png)
-
 ## Result
 
 Successfully built and verified a MongoDB-backed REST API using Express, Mongoose, and `dotenv`, confirming persistence and full CRUD (`POST`, `GET`, `PUT`, `DELETE`) with validation and error handling.

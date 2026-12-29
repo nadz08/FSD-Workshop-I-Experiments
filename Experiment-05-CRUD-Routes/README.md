@@ -39,10 +39,6 @@ Use Postman or `curl` to send requests to `http://localhost:3000/students`. For 
 
 > **Note:** Records are stored in memory and reset when the server restarts.
 
-## Output Screenshot
-
-[`../output/Experiment-05.png`](../output/Experiment-05.png)
-
 ## Result
 
 Successfully implemented and verified `GET`, `POST`, `PUT`, and `DELETE` routes using Node.js's built-in `http` module, including JSON parsing, validation (`400`), and missing resource/route handling (`404`).

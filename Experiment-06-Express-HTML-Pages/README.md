@@ -36,10 +36,6 @@ Open in a browser:
 - `http://localhost:3000/contact` → Contact Page
 - `http://localhost:3000/services` → `Page not found` (`404`)
 
-## Output Screenshot
-
-[`../output/Experiment-06.png`](../output/Experiment-06.png)
-
 ## Result
 
 Successfully created an Express.js server that asynchronously reads and serves separate HTML files for `/`, `/about`, and `/contact` using `fs/promises`, returning `404 Page not found` for unknown routes.

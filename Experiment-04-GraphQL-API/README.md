@@ -67,8 +67,6 @@ Single student query (`student(id: "1") { name branch }`):
 }
 ```
 
-Output screenshot: [`../output/Experiment-04.png`](../output/Experiment-04.png)
-
 ## Result
 
 Successfully built and verified a GraphQL API integrated with Express, returning exact requested fields for both list (`students`) and filtered (`student(id)`) queries.

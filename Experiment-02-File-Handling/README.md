@@ -46,8 +46,6 @@ File deleted.
 Verification: notes.txt is no longer present after the program completes.
 ```
 
-Output screenshot: [`../output/Experiment-02.png`](../output/Experiment-02.png)
-
 ## Result
 
 Successfully performed asynchronous file CRUD operations (create, read, append/update, and delete) using `fs/promises` with `try`/`catch` error handling and verified that `notes.txt` is removed at the end of execution.

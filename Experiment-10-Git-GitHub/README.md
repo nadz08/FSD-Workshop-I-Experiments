@@ -65,10 +65,6 @@ Experiment-10-Git-GitHub/
 - Repository: [nadz08/FSD-Workshop-I-Experiments](https://github.com/nadz08/FSD-Workshop-I-Experiments)
 - Verified with `git log --oneline` and `git ls-files` that commit history progresses experiment-by-experiment and that `.env` and `node_modules/` are never tracked.
 
-## Output Screenshot
-
-[`../output/Experiment-10.png`](../output/Experiment-10.png)
-
 ## Result
 
 Successfully structured the Express + MongoDB REST API project with modular files, `.env.example`, `.gitignore`, and complete documentation, and verified clean Git tracking and GitHub submission without exposing credentials or dependencies.

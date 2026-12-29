@@ -46,8 +46,6 @@ Listener 2: update interface
 4. setImmediate callback
 ```
 
-Output screenshot: [`../output/Experiment-01.png`](../output/Experiment-01.png)
-
 ## Observations & Verification
 
 - The `greet` and `exit` custom events execute synchronously in the order they are emitted, followed by both `click` listeners attached to the simulated `button` emitter.

@@ -28,10 +28,6 @@ Perform insert, find, update, and delete (CRUD) operations on `studentDB.student
    mongosh --quiet --file crud.js
    ```
 
-## Output Screenshot
-
-[`../output/Experiment-08.png`](../output/Experiment-08.png)
-
 ## Result
 
 Successfully inserted 5 student records using `insertMany()`, filtered students with `age > 20` using `$gt` (returning Diya, Kabir, and Rohan), updated `CSE102` (Diya) to `age: 22` using `$set`, deleted `CSE104` (Meera), and verified 4 documents remain in `studentDB.students`.

@@ -40,10 +40,6 @@ Access MongoDB locally (or via MongoDB Atlas) and create a database named `stude
 
 > **Note:** MongoDB creates and displays a database in `show dbs` only after at least one document is inserted into it.
 
-## Output Screenshot
-
-[`../output/Experiment-07.png`](../output/Experiment-07.png)
-
 ## Result
 
 Successfully connected to local MongoDB using `mongosh`, created the `studentDB` database and `students` collection, inserted a sample document (`CSE001`), and verified it with `find()`, `listDatabases`, and `getCollectionNames()`.

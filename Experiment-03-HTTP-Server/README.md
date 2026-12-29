@@ -47,8 +47,6 @@ X-Workshop: FSD-Workshop-I
 Hello World
 ```
 
-Output screenshot: [`../output/Experiment-03.png`](../output/Experiment-03.png)
-
 ## Result
 
 Successfully created a basic HTTP server using Node.js's built-in `http` module, verified it responds with status `200 OK`, `Content-Type: text/plain; charset=utf-8`, custom header `X-Workshop: FSD-Workshop-I`, and body `Hello World`.
