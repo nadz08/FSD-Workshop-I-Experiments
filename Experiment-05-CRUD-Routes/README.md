@@ -24,6 +24,7 @@ Create routes that handle `GET`, `POST`, `PUT`, and `DELETE` requests in Node.js
 | Method | Route | Description | Status Codes |
 | ------ | ----- | ----------- | ------------ |
 | `GET` | `/students` | Return all student records | `200` |
+| `GET` | `/students/:id` | Return a single student by numeric `id` | `200`, `404` |
 | `POST` | `/students` | Create a new student (`{ name, age }`) | `201`, `400` |
 | `PUT` | `/students/:id` | Update a student by numeric `id` | `200`, `400`, `404` |
 | `DELETE` | `/students/:id` | Delete a student by numeric `id` | `200`, `404` |
