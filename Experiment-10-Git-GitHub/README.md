@@ -57,6 +57,7 @@ Experiment-10-Git-GitHub/
 | `GET` | `/health` | Health check (`{ "status": "ok" }`) |
 | `POST` | `/students` | Create a new student record |
 | `GET` | `/students` | Retrieve all student records |
+| `GET` | `/students/:id` | Retrieve a student record by `_id` |
 | `PUT` | `/students/:id` | Update a student record by `_id` |
 | `DELETE` | `/students/:id` | Delete a student record by `_id` |
 
