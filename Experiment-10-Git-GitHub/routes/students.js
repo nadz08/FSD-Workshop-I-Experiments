@@ -24,6 +24,23 @@ router.get('/', async (req, res) => {
   }
 });
 
+// GET /students/:id
+router.get('/:id', async (req, res) => {
+  try {
+    const { id } = req.params;
+    if (!mongoose.isValidObjectId(id)) {
+      return res.status(400).json({ error: 'Invalid student ID' });
+    }
+    const student = await Student.findById(id);
+    if (!student) {
+      return res.status(404).json({ error: 'Student not found' });
+    }
+    return res.status(200).json(student);
+  } catch (err) {
+    return res.status(500).json({ error: err.message });
+  }
+});
+
 // PUT /students/:id
 router.put('/:id', async (req, res) => {
   try {

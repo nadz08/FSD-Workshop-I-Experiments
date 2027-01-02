@@ -22,6 +22,10 @@ app.get('/health', (req, res) => {
 
 app.use('/students', studentRoutes);
 
+app.use((req, res) => {
+  res.status(404).json({ error: 'Route not found' });
+});
+
 async function start() {
   try {
     await mongoose.connect(MONGODB_URI);
