@@ -65,6 +65,23 @@ app.get('/students', async (req, res) => {
   }
 });
 
+// GET /students/:id - Retrieve a student by MongoDB _id
+app.get('/students/:id', async (req, res) => {
+  try {
+    const { id } = req.params;
+    if (!mongoose.isValidObjectId(id)) {
+      return res.status(400).json({ error: 'Invalid student ID' });
+    }
+    const student = await Student.findById(id);
+    if (!student) {
+      return res.status(404).json({ error: 'Student not found' });
+    }
+    return res.status(200).json(student);
+  } catch (err) {
+    return res.status(500).json({ error: err.message });
+  }
+});
+
 // PUT /students/:id - Update a student by MongoDB _id
 app.put('/students/:id', async (req, res) => {
   try {
