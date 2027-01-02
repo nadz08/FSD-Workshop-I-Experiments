@@ -40,6 +40,7 @@ Create a REST API using Express.js and MongoDB (via Mongoose) supporting `POST /
 4. Test the endpoints using Postman or `curl`:
    - `POST /students` — `{ "rollNo": "CSE201", "name": "Anaya", "age": 20, "branch": "CSE" }`
    - `GET /students`
+   - `GET /students/:id`
    - `PUT /students/:id` — `{ "age": 21 }`
    - `DELETE /students/:id`
 
