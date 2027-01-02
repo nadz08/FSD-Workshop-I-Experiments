@@ -43,6 +43,16 @@ const server = http.createServer(async (req, res) => {
     return sendJSON(res, 200, students);
   }
 
+  // GET /students/:id -> return a single student
+  if (method === 'GET' && idMatch) {
+    const id = Number(idMatch[1]);
+    const student = students.find((s) => s.id === id);
+    if (!student) {
+      return sendJSON(res, 404, { error: 'Student not found' });
+    }
+    return sendJSON(res, 200, student);
+  }
+
   // POST /students -> create a new student
   if (method === 'POST' && url === '/students') {
     try {
